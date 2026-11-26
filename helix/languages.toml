@@ -24,6 +24,9 @@ roots = ["pom.xml", "build.gradle", ".git", "mvnw"]
 [language-server.typescript-language-server]
 command = "C:\\Users\\username\\Documents\\dev-tools\\tsls.bat"
 
+[language-server.typescript-language-server.config]
+tsserver.path = "D:\\Users\\username\\Documents\\java-configs\\nodejs-20\\npm-packages\\node_modules\\typescript\\lib\\tsserver.js"
+
 [language-server.angular]
 command = "C:\\Users\\username\\Documents\\dev-tools\\ngserver.bat"
 
