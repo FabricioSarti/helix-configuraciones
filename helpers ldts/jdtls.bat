@@ -9,7 +9,7 @@ set "WS=%WS:\=_%"
   -Dfile.encoding=UTF-8 ^
   -Dstdout.encoding=UTF-8 ^
   -Dstderr.encoding=UTF-8 ^
-  -javaagent:"C:\Users\username\Documents\java-configs\librerias\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar" ^
+  -javaagent:"C:\Users\username\Documents\java-configs\librerias\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar" ^
   -Declipse.application=org.eclipse.jdt.ls.core.id1 ^
   -Dosgi.bundles.defaultStartLevel=4 ^
   -Declipse.product=org.eclipse.jdt.ls.core.product ^
